@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**linaalnami/Linaalnami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./1A5C03EC-38C2-4E1C-AFD0-FD48DEA55A1C.gif" width="100%" />
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# ✦ Lina Alnami ✦
+
+**Information Systems Graduate | Data Science**
+
+Exploring AI, Data, and Technology.
+
+<br>
+
+✦ Learning · Building · Exploring ✦
+
+</div>
