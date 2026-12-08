@@ -6,7 +6,7 @@
 
 # ✦ Lina Alnami ✦
 
-**Information Systems Graduate | Data Science.**
+**Information Systems Graduate | Data Science**
 
 Exploring AI, Data, and Technology.
 
